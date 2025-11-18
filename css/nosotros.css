@@ -1,10 +1,11 @@
-
+/* --- TÍTULO --- */
 .nosotros-title {
     color: #c70000; 
     text-decoration: underline;
     font-weight: bold;
 }
 
+/* --- SECCIONES (Misión, Visión, Valores) --- */
 .nosotros-section h2 {
     color: #ffd700; 
     font-weight: bold;
@@ -15,15 +16,24 @@
     text-align: justify;
 }
 
-
+/* --- RECUADRO DE IMAGEN --- */
 .imagen-recuadro {
-    border: 3px solid #c70000; 
+    border: 3px solid #c70000;
     padding: 10px;
     border-radius: 8px;
     background-color: #fff6e6;
+    overflow: hidden; /* evita que la imagen se salga del borde */
 }
 
+/* --- IMÁGENES AJUSTADAS --- */
+.imagen-recuadro img {
+    width: 100%;
+    height: 280px;          /* ajusta a 250–350px según tu gusto */
+    object-fit: cover;      /* evita deformación y hace zoom elegante */
+    border-radius: 5px;
+}
 
+/* --- LISTA DE VALORES --- */
 .valores-list {
     list-style-type: disc;
     padding-left: 20px;
