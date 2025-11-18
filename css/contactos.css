@@ -1,0 +1,33 @@
+.contacto-container h1, .contacto-container h2 {
+    color: #c70000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+form .form-label {
+    font-weight: 500;
+    color: #c70000;
+}
+
+form .form-control {
+    border: 2px solid #ffd700;
+    border-radius: 5px;
+}
+
+form .btn-danger {
+    background-color: #c70000;
+    border-color: #c70000;
+}
+
+form .btn-warning {
+    background-color: #ffd700;
+    color: #c70000;
+    border-color: #ffd700;
+}
+
+.map-container {
+    border: 2px solid #c70000;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #fff6e6;
+}

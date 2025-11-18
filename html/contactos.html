@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - La Casita del Sabor</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/contactos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="../icono/logo.jpg" type="image/x-icon">
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../icono/logo.jpg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+                La Casita del Sabor
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contactos.html">Contáctanos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <main class="contacto-container container my-5">
+        <h1 class="text-center mb-4">Contáctanos</h1>
+        <form class="row g-3 needs-validation" novalidate>
+            
+            <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre *</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Ingrese su nombre" required>
+                <div class="invalid-feedback">
+                    Este campo es obligatorio.
+                </div>
+            </div>
+
+           
+            <div class="col-md-6">
+                <label for="telefono" class="form-label">Teléfono *</label>
+                <input type="number" class="form-control" id="telefono" placeholder="Ingrese su teléfono" required>
+                <div class="invalid-feedback">
+                    Este campo es obligatorio.
+                </div>
+            </div>
+
+           
+            <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com">
+            </div>
+
+            
+            <div class="col-md-6">
+                <label class="form-label">Suscribirse a boletín</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="boletin">
+                    <label class="form-check-label" for="boletin">
+                        Sí, quiero recibir noticias y promociones
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escriba su mensaje aquí" style="resize:none;"></textarea>
+            </div>
+
+            
+            <div class="col-12 d-flex justify-content-between">
+                <button type="submit" class="btn btn-danger">Enviar</button>
+                <button type="reset" class="btn btn-warning">Cancelar</button>
+            </div>
+        </form>
+
+        
+        <div class="map-container mt-5">
+            <h2 class="text-center mb-3">Ubícanos aquí</h2>
+            <div id="map" style="width:100%;height:400px;"></div>
+        </div>
+    </main>
+
+    
+    <footer class="mt-5">
+        <p>© 2025 La Casita del Sabor - Todos los derechos reservados</p>
+        <p>
+            <a href="../index.html">Inicio</a> |
+            <a href="productos.html">Productos</a> |
+            <a href="contactos.html">Contáctanos</a> |
+            <a href="nosotros.html">Nosotros</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/map.js"></script>
+    <script src="../js/forms.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6ctdBU1PatNz_wwD2kVLmB6_87Dwsw1M&callback=initMap" async defer></script>
+</body>
+
+</html>

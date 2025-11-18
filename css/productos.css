@@ -1,0 +1,39 @@
+
+.productos-container h1 {
+    color: #c70000;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.card {
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    background-color: #fff6e6;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card-title {
+    color: #c70000;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #333;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #ffd700;
+}
